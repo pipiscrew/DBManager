@@ -10,6 +10,7 @@ URFormName.Show
 'generic way on 'BACK' button unload with
 Unload Me
 Set URFormName = Nothing
+Exit Sub
 ```
 
 # when parent calls the form as modal, it just needs

@@ -19,3 +19,6 @@ End Sub
 reference :  
 * [aivosto](https://www.aivosto.com/articles/obscure-vb.html#erl)
 * [darinhiggins.VBLiner](https://darinhiggins.com/2007/05/23/visual-basic-and-line-numbers/) - application adds automatically the line numbers
+* [mztools v3](https://web.archive.org/web/20150206030204/http://mztools.com/v3/download.aspx)
+
+<img width="288" height="143" alt="2026-12-01_135310" src="https://github.com/user-attachments/assets/56c2025e-ce7b-4f01-b18b-57d404efcd39" />
